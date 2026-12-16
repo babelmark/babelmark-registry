@@ -31,15 +31,15 @@
   },
   {
     "Name": "maruku",
-    "Url": "dWA4tSUE0BW//KxOVJqZ/uJAUtrz1Gd+XZGMu1iozxCoHUBXlIJ3KIsinZN/z1IQZc/kDFJGqRTabU8NRBEfKOlrWrwG1U1DMgzm5hKSHj0=",
+    "Url": "zvOfYiLCoeudEjWUvOpZuKxdcRHD3HyOPhJ3KDHZzxjwW7KVm7FDJ6QBSi2IVjaQBEDC0lwZgVq280xGrwT7oMFzkPiaXKXOvdnkEpyOKc4=",
     "Lang": "Ruby",
     "Repo": "https://github.com/bhollis/maruku"
   },
   {
     "Name": "maruku-math",
-    "Url": "F1g2GaYviCx8xQWDpTDyt7VJB0EedMJrGBDKS1y8owvpmhgRerjfmrwS4ovpMLGcH9kGsf75LZmVlvY+pfbnJnxDA7iiXjXQzXcu/7qXrZI4SXykMB6GrOw9ywGOQoGl",
+    "Url": "TQkb1c6IfrUCqlByd64jxHyvDKxQnWopY+jKEdY8gVE/1tlFowB8AkOkXJRGbGk2wm9HRTwKbTNPaAzK0DoUOBXU15SFpLEOpk8zEL6l97M=",
     "Lang": "Ruby",
-    "Repo": "https://github.com/bhollis/maruku"
+    "Repo": "https://github.com/distler/maruku"
   },
   {
     "Name": "multimarkdown",
